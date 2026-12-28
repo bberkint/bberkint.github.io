@@ -1,0 +1,438 @@
+﻿<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Batın Berkin Topaloğlu • Portfolio</title>
+
+<style>
+
+*{box-sizing:border-box}html{scroll-behavior:smooth;--m:#8bffcc;--b:#293431}body{margin:auto;background:#090e10;color:#f2f6f5;font:16px Arial,sans-serif;width:min(88%,1210px)}a{color:inherit;text-decoration:none}a:hover,em,summary:hover{color:var(--m)}header,nav,footer,.row,.buttons{display:flex;align-items:center;gap:30px}header,footer,.row{justify-content:space-between}header{height:88px;border-bottom:1px solid var(--b);font-size:14px}strong{font-size:26px;letter-spacing:-2px}em{font-style:normal}small,.tag,figcaption,time{font:12px Consolas,monospace;letter-spacing:1px;color:var(--m)}.hero{position:relative;padding:clamp(75px,9vw,140px) 0;isolation:isolate}.tag:before{content:'';display:inline-block;width:7px;height:7px;background:var(--m);border-radius:50%;box-shadow:0 0 14px #50ffaa;margin-right:11px}h1,h2,h3{letter-spacing:-.065em;margin:0}h1{font-size:clamp(55px,7.7vw,107px);line-height:.98;margin:28px 0}p{color:#a7b5b7;line-height:1.6;max-width:620px}.hero p{font-size:clamp(17px,1.5vw,22px);max-width:48%}.buttons{margin-top:36px;font-size:15px}.cta{border-radius:30px;background:var(--m);color:#091714;padding:16px 24px;font-weight:bold}.cta:hover{background:white;color:black}figure{position:absolute;margin:0;right:-5%;width:55%;top:50%;transform:translateY(-50%);z-index:-1;text-align:center}canvas{width:100%;aspect-ratio:1.1;background:radial-gradient(closest-side,#11332f88,transparent)}figcaption{color:#79918d;font-size:10px}button{background:none;color:var(--m);border:1px solid #37534c;border-radius:50%;width:30px;height:30px;cursor:pointer;margin-left:12px}section,footer{border-top:1px solid var(--b);padding:58px 0}h2{font-size:clamp(38px,4vw,62px);margin:14px 0 38px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}article{padding:24px;border:1px solid var(--b);border-radius:18px;background:#101719}svg{display:block;width:100%;border-radius:10px;margin-bottom:26px}h3{font-size:26px;letter-spacing:-1px;margin-top:12px}details{padding:22px 0;border-bottom:1px solid var(--b)}summary{cursor:pointer;font-size:20px}time{float:right}footer{font-size:14px;flex-wrap:wrap}#contact a{font-size:clamp(16px,3vw,40px);letter-spacing:-.04em}
+
+@media(max-width:850px){.grid{grid-template-columns:1fr}figure{position:relative;transform:none;width:100%;right:auto;margin:22px auto 0;max-width:440px}.hero p{max-width:100%}.hero{padding:60px 0 34px}nav,.buttons{gap:16px}header{height:72px}time{display:block;float:none;margin-bottom:8px}summary{list-style:none}summary:after{content:' +';color:var(--m)}details[open] summary:after{content:' −'}section{padding:40px 0}h1{font-size:12vw}header small{display:none}}
+
+html{--m:#5140de;--b:#d6dced}
+
+body{background:radial-gradient(ellipse 42% 510px at 79% 320px,#d2f7ff,transparent),radial-gradient(ellipse 38% 460px at 63% 360px,#e6deff,transparent),#f8faff;color:#142042}
+
+p{color:#485674}.cta{color:white;background:#5745eb;box-shadow:0 10px 24px #5244ec30}.cta:hover{background:#3325b1;color:white}
+
+.tag{color:#00725c}.tag:before{background:#00b88a;box-shadow:0 0 0 5px #00bb8820}
+
+article{background:white;box-shadow:0 10px 28px #364d8610}
+
+figure{right:-3%;width:53%}figure svg{margin:0;overflow:visible;filter:drop-shadow(0 14px 18px #3643781c)}
+
+figcaption{color:#506083}button{border-color:#abb9dc;background:white}
+
+#contact nav{flex-wrap:wrap;gap:14px}#contact a{font-size:clamp(15px,2vw,24px);background:white;padding:16px 21px;border:1px solid var(--b);border-radius:16px}#contact a:last-child{background:#0966be;color:white}#contact a:hover{box-shadow:0 6px 24px #405bb822}
+
+.code{animation:type 7s infinite}.flow{stroke-dasharray:6 9;animation:stream 1s linear infinite}.bar{transform-box:fill-box;transform-origin:bottom;animation:grow 7s infinite both}.trend{stroke-dasharray:1;animation:plot 7s infinite}
+
+@keyframes type{0%{width:0}30%,100%{width:340px}}
+
+@keyframes stream{to{stroke-dashoffset:-30}}
+
+@keyframes grow{0%,24%{transform:scaleY(.08)}48%,94%{transform:scaleY(1)}100%{transform:scaleY(.08)}}
+
+@keyframes plot{0%,42%{stroke-dashoffset:1}72%,94%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}
+
+.paused *{animation-play-state:paused!important}
+
+@media(max-width:850px){figure{right:auto;width:100%}}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}figure:not(.playing) *{animation:none}}
+
+html.dark{color-scheme:dark;--m:#adacff;--b:#34415d}
+
+.dark body{color:#f3f6ff;background:radial-gradient(ellipse 42% 510px at 79% 320px,#123b50,transparent),radial-gradient(ellipse 38% 460px at 63% 360px,#292458,transparent),#0d1323}
+
+.dark :is(p,figcaption){color:#bbc9df}
+
+.dark .tag{color:#65efc5}
+
+.dark article,.dark button,.dark #contact a:first-child{background:#182239}
+
+.dark .cta:hover{background:#6958fa}
+
+.dark figure svg>rect:nth-of-type(2){fill:#182239}
+
+.dark figure svg>text,.dark #bars text{fill:#dfebff}
+
+.dark figure path[stroke="#e6ebf7"]{stroke:#33415e}
+
+#theme{display:grid;place-items:center;width:38px;height:38px;margin:0;color:var(--m);border-color:var(--b);flex:none}
+
+#theme:hover{border-color:currentColor}#theme svg{width:20px;margin:0;border-radius:0}
+
+.sun,.dark .moon{display:none}.dark .sun{display:block}
+
+header nav{margin-left:auto}
+
+@media(max-width:550px){header{gap:10px;font-size:13px}header nav{gap:12px}#theme{width:32px;height:32px}header strong{font-size:22px}}
+
+#lang{font:600 14px Arial;padding:9px 7px;border-radius:12px;border:1px solid var(--b);background:white;color:inherit;cursor:pointer}.dark #lang{background:#182239}
+
+#contact p{font-size:18px;margin:0 0 28px}#contact h2{margin-bottom:20px}
+
+@media(max-width:680px){header{flex-wrap:wrap;height:auto;padding:14px 0;gap:12px}header nav{order:5;width:100%;justify-content:space-between;font-size:15px}#lang{margin-left:auto}.hero{padding-top:42px}.buttons{flex-wrap:wrap}.cta{padding:14px 16px}#contact a{max-width:100%;overflow-wrap:anywhere}summary time{float:none;display:block}}
+
+.grid article{min-width:0;overflow-wrap:anywhere}.projectLinks{display:flex;gap:18px;color:var(--m);font-weight:bold}.cover{aspect-ratio:5/3;display:grid;place-items:center;background:linear-gradient(125deg,#302391,#087979);color:white;border-radius:10px;font:700 28px monospace;margin-bottom:26px}
+
+#about p{max-width:780px;font-size:18px}.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px}.skills h3{margin:0;font-size:21px;letter-spacing:-.03em}.skills p{margin:10px 0 0}.langs{margin-top:32px}.levels{display:flex;flex-wrap:wrap;gap:12px;padding:0;list-style:none}.levels li{border:1px solid var(--b);border-radius:24px;padding:10px 18px;color:var(--m)}h2{overflow-wrap:anywhere}
+</style>
+
+<script>
+
+document.documentElement.classList.add('dark');try{if(localStorage.getItem('bbt-theme')==='light')document.documentElement.classList.remove('dark')}catch{}
+
+</script>
+
+<header><a href="#"><strong>BBT<em>.</em></strong></a><nav><a href="#work">Projects</a><a href="#about">About</a><a href="#contact">Contact ↗</a></nav><small>BERLIN, DE</small><select id="lang" aria-label="Language"><option value="en" selected>English</option><option value="de">Deutsch</option><option value="tr">Türkçe</option></select><button id="theme" type="button" aria-label="Switch to dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button></header>
+
+<script>
+
+const toggle=document.getElementById('theme'),root=document.documentElement;
+
+function themeLabel(){
+
+toggle.title=root.classList.contains('dark')?({de:'Helles Design',tr:'Açık temaya geç'}[root.lang]||'Switch to light theme'):({de:'Dunkles Design',tr:'Koyu temaya geç'}[root.lang]||'Switch to dark theme');
+
+toggle.setAttribute('aria-label',toggle.title)
+
+}
+
+toggle.onclick=()=>{
+
+const dark=root.classList.toggle('dark');
+
+try{localStorage.setItem('bbt-theme',dark?'dark':'light')}catch{}
+
+themeLabel()
+
+};
+
+themeLabel()
+
+</script>
+
+<main><div class="hero"><span class="tag">OPEN TO WORK</span>
+
+<h1>Batın Berkin<br>Topaloğlu<em>.</em></h1>
+
+<p>Computer engineer studying data analytics in Berlin. I build software and explore patterns in data with Python and SQL.</p>
+
+<div class="buttons"><a class="cta" href="#work">View projects　↓</a><a href="https://github.com/bberkint">GitHub ↗</a></div>
+
+<figure><svg viewBox="0 0 560 440" role="img" aria-label="Python code groups sample events by day and draws a weekly activity chart">
+
+<defs><clipPath id="typing"><rect class="code" x="48" y="83" width="340" height="111"/></clipPath>
+
+<linearGradient id="purple" x2="0" y2="1"><stop stop-color="#6552ff"/><stop offset="1" stop-color="#aea5ff"/></linearGradient></defs>
+
+<rect x="22" y="25" width="389" height="202" rx="20" fill="#20294e"/>
+
+<g fill="#ff857b"><circle cx="49" cy="51" r="5"/><circle cx="66" cy="51" r="5" fill="#ffca55"/><circle cx="83" cy="51" r="5" fill="#54eac3"/></g>
+
+<g font-family="Consolas,monospace" font-size="16" fill="white"><text x="159" y="56" fill="#ced4f6" font-size="14">activity.py</text>
+
+<g clip-path="url(#typing)"><text x="49" y="104"><tspan fill="#cfadff">import</tspan> pandas as pd</text>
+
+<text x="49" y="131">df = pd.read_csv(<tspan fill="#69efcb">"events.csv"</tspan>)</text>
+
+<text x="49" y="158">daily = df.groupby(<tspan fill="#69efcb">"day"</tspan>).size()</text>
+
+<text x="49" y="185">daily.plot(<tspan fill="#ffbd79">kind</tspan>=<tspan fill="#69efcb">"bar"</tspan>)</text></g></g>
+
+<path d="M411 115H470Q492 115 492 137V221" fill="none" stroke="#5845df" stroke-width="3" class="flow"/>
+
+<rect x="139" y="206" width="401" height="216" rx="21" fill="white"/>
+
+<text x="164" y="242" font-size="18" font-weight="bold" fill="#20294e">Weekly Activity</text>
+
+<path stroke="#e6ebf7" d="M164 272H514M164 309H514M164 346H514M164 383H514"/>
+
+<g id="bars"></g>
+
+<path class="trend" pathLength="1" d="M189 340L239 301L289 320L339 281L389 296L439 266L489 252" fill="none" stroke="#00b99a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg><figcaption>01　 /　 PYTHON → VISUALIZATION <button aria-label="Pause animation">Ⅱ</button></figcaption></figure></div>
+
+<section id="about"><small>01　/　ABOUT ME</small><h2>From Software to Data</h2>
+
+<p>I studied computer engineering in Türkiye and worked on mobile apps and .NET applications in Istanbul. Back then, I used SQL to connect applications to their data. Today, I also use it to explore what that data can tell us.</p><p>In my MSc in Data Analytics at Berlin School of Business and Innovation, I work with Python to clean datasets, visualize patterns and test predictive models.</p>
+
+<p>I’m looking for internships, working student roles and junior positions in data analytics, software development and IT across Germany.</p>
+
+</section><section id="skills"><small>02 / TOOLKIT</small><h2>Technical Skills</h2><div class="skills"><article><h3>Data Analytics</h3><p>Python · pandas · NumPy · Matplotlib</p></article><article><h3>Databases</h3><p>SQL · SQL Server · SQLite</p></article><article><h3>Machine Learning Basics</h3><p>Regression · Classification · KNN</p></article><article><h3>Software Development</h3><p>C# · .NET · Flutter · Dart</p></article><article><h3>Web Development</h3><p>HTML · CSS · ASP.NET Core MVC</p></article><article><h3>Tools</h3><p>Git · GitHub · Jupyter Notebook</p></article></div></section><section id="work"><small>03　/　PORTFOLIO</small><h2>Selected Projects</h2>
+
+<div class="grid">
+
+<template id="art0"><svg viewBox="0 0 300 180" style="background:#183832"><path fill="#8bffcc" d="M66 40h120q12 0 12 12v45q0 12-12 12h-85l-28 18v-18q-12 0-12-12V52q0-12 5-12"/><path fill="#347668" stroke="#adffe1" d="M134 77h104v59h-9v14l-24-14h-71z"/><path stroke="#102c27" stroke-width="6" stroke-dasharray="6 9" d="M85 65h49"/><path stroke="white" stroke-width="4" d="M158 106h5m5-9v18m9-27v36m9-28v20m9-16v12m9-20v28m9-18v8"/></svg></template>
+
+<template id="art1"><svg viewBox="0 0 300 180" style="background:#17273c"><defs><pattern id="f" width="17" height="180" patternUnits="userSpaceOnUse"><path fill="#90beff" d="M0 0h10v180H0z"/></pattern></defs><path fill="url(#f)" d="M33 59L148 23l120 48v77l-120-17-115 25z"/><path fill="#152843" opacity=".48" d="M148 23l120 48v77l-120-17z"/></svg></template>
+
+<template id="art2"><svg viewBox="0 0 300 180" style="background:#302644"><g transform="rotate(-20 150 90)" stroke="#ae96d9" fill="none" stroke-width="2"><path d="M40 43v90h220V43M95 43v90m55-90v90m55-90v90"/><rect x="104" y="52" width="37" height="70" rx="10" fill="#d2b7ff"/><path stroke="#302644" stroke-width="10" d="M108 70h29m-29 34h29"/></g></svg></template></div></section>
+
+<section id="experience"><small>04 / BACKGROUND</small><h2>Experience &amp; Education</h2><details open><summary><time>2026 – PRESENT</time>Working Student, Store Operations · EDEKA</summary><p>At EDEKA in Berlin, I monitor stock levels, replenish shelves and help the store manager coordinate daily operations.</p></details>
+<details open><summary><time>2026 – PRESENT</time>Berlin School of Business and Innovation</summary><p>MSc in Data Analytics · Expected November 2027<br>Python, pandas, NumPy, Matplotlib, SQL and model evaluation.</p></details>
+
+<details><summary><time>2024</time>Junior Software Developer · 3T Bilişim</summary><p>Developed and tested application features using C#, .NET and SQL. Helped troubleshoot bugs and maintain existing software.</p></details>
+
+<details><summary><time>2022 – 2023</time>Software Development Internships</summary><p>Built Flutter interface components at 3T Bilişim in 2022 and worked on database integration for a layered .NET application at Silivri Municipality in 2023.</p></details>
+
+<details><summary><time>2018 – 2024</time>Karabük University</summary><p>BSc in Computer Engineering · Faculty of Engineering</p></details></section>
+
+<section id="focus"><small>05 / LEARNING</small><h2>Currently Exploring</h2><div class="skills"><article><h3>Data Visualization</h3><p>I try different ways to show the same dataset and compare which charts make trends easiest to spot.</p></article><article><h3>Model Evaluation</h3><p>I compare how decision trees and KNN classify examples they haven’t seen during training.</p></article><article><h3>German in Berlin</h3><p>I’m building on my A2 German by practicing everyday conversations and learning vocabulary for work.</p></article></div><h3 class="langs">Languages</h3><ul class="levels"><li>Turkish · Native</li><li>English · B2</li><li>German · A2</li></ul></section><section id="contact"><small>06　/　CONTACT</small><h2>Let’s Talk</h2><p>Hiring in Germany or curious about one of my projects? I’d love to hear what your team is building and where I could contribute. Email me or send me a message on LinkedIn.</p><nav><a href="mailto:topaloglubatinberkin@gmail.com">topaloglubatinberkin@gmail.com <em>↗</em></a><a href="https://www.linkedin.com/in/batinberkintopaloglu/">LinkedIn ↗</a></nav></section></main>
+
+<footer><a href="#">BBT. ↑</a><nav><a href="https://www.linkedin.com/in/batinberkintopaloglu/">LinkedIn ↗</a><a href="https://github.com/bberkint">GitHub ↗</a></nav></footer>
+
+<script>
+
+const figure=document.querySelector('figure'),button=figure.querySelector('button');
+
+document.querySelector('#bars').innerHTML=[33,72,53,92,77,107,121].map((h,i)=>
+
+`<rect class="bar" style="animation-delay:${i*.09}s" x="${174+i*50}" y="${383-h}" width="30" height="${h}" rx="6" fill="url(#purple)"/><text x="${189+i*50}" y="402" font-size="12" text-anchor="middle" fill="#536185">${['Mon','Tue','Wed','Thu','Fri','Sat','Sun'][i]}</text>`).join('');
+
+let playing=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function update(){
+
+figure.classList.toggle('playing',playing);
+
+figure.classList.toggle('paused',!playing);
+
+button.textContent=playing?'Ⅱ':'▶';
+
+button.setAttribute('aria-label',playing?({de:'Animation pausieren',tr:'Animasyonu duraklat'}[root.lang]||'Pause animation'):({de:'Animation starten',tr:'Animasyonu oynat'}[root.lang]||'Play animation'))
+
+}
+
+button.onclick=()=>{playing=!playing;update()};update()
+
+</script><script>
+
+const translations={"Projects": ["Projekte", "Projeler"], "About": ["Über mich", "Hakkımda"], "Contact ↗": ["Kontakt ↗", "İletişim ↗"], "BERLIN, DE": ["BERLIN, DE", "BERLİN, ALMANYA"], "OPEN TO WORK": ["OFFEN FÜR JOBANGEBOTE", "İŞ FIRSATLARINA AÇIĞIM"], "Computer engineer studying data analytics in Berlin. I build software and explore patterns in data with Python and SQL.": ["Ich bin Computeringenieur und studiere Data Analytics in Berlin. Ich entwickle Software und untersuche mit Python und SQL Muster in Daten.", "Berlin’de veri analitiği alanında yüksek lisans yapan bir bilgisayar mühendisiyim. Yazılım geliştiriyor, Python ve SQL ile verilerdeki örüntüleri inceliyorum."], "View projects　↓": ["Projekte ansehen ↓", "Projeleri gör ↓"], "Weekly Activity": ["Wochenaktivität", "Haftalık Etkinlik"], "01　 /　 PYTHON → VISUALIZATION": ["01 / PYTHON → VISUALISIERUNG", "01 / PYTHON → GÖRSELLEŞTİRME"], "Selected Projects": ["Ausgewählte Projekte", "Öne Çıkan Projeler"], "From Software to Data": ["Von Software zur Datenanalyse", "Yazılımdan Veri Analitiğine"], "I’m looking for internships, working student roles and junior positions in data analytics, software development and IT across Germany.": ["Ich suche deutschlandweit nach Praktika, Werkstudentenstellen und Juniorpositionen in den Bereichen Datenanalyse, Softwareentwicklung und IT.", "Almanya genelinde veri analitiği, yazılım geliştirme ve IT alanlarında staj, çalışan öğrenci (Werkstudent) ve başlangıç seviyesi pozisyonlar arıyorum."], "2026 – PRESENT": ["SEIT 2026", "2026 – DEVAM EDİYOR"], "MSc in Data Analytics · Expected November 2027": ["M.Sc. Data Analytics · Voraussichtlicher Abschluss im November 2027", "Veri Analitiği Yüksek Lisansı · Beklenen mezuniyet Kasım 2027"], "Python, pandas, NumPy, Matplotlib, SQL and model evaluation.": ["Python, pandas, NumPy, Matplotlib, SQL und Modellbewertung.", "Python, pandas, NumPy, Matplotlib, SQL ve model değerlendirme."], "Junior Software Developer · 3T Bilişim": ["Junior-Softwareentwickler · 3T Bilişim", "Junior Yazılım Geliştirici · 3T Bilişim"], "Developed and tested application features using C#, .NET and SQL. Helped troubleshoot bugs and maintain existing software.": ["Ich entwickelte und testete Funktionen mit C#, .NET und SQL und unterstützte das Team bei der Fehlersuche und Wartung.", "C#, .NET ve SQL kullanarak yeni özellikler geliştirdim ve test ettim. Hataların giderilmesine ve mevcut yazılımların bakımına destek verdim."], "Software Development Internships": ["Praktika in der Softwareentwicklung", "Yazılım Geliştirme Stajları"], "Built Flutter interface components at 3T Bilişim in 2022 and worked on database integration for a layered .NET application at Silivri Municipality in 2023.": ["2022 entwickelte ich bei 3T Bilişim Oberflächen mit Flutter. 2023 arbeitete ich bei der Stadtverwaltung Silivri an der Datenbankanbindung einer mehrschichtigen .NET-Anwendung.", "2022’de 3T Bilişim’de Flutter ile arayüz bileşenleri geliştirdim. 2023’te Silivri Belediyesinde çok katmanlı bir .NET uygulamasının veri tabanı entegrasyonunda çalıştım."], "Karabük University": ["Universität Karabük", "Karabük Üniversitesi"], "BSc in Computer Engineering · Faculty of Engineering": ["B.Sc. Computer Engineering · Fakultät für Ingenieurwissenschaften", "Bilgisayar Mühendisliği Lisansı · Mühendislik Fakültesi"], "Let’s Talk": ["Schreib mir", "Tanışalım"], "Hiring in Germany or curious about one of my projects? I’d love to hear what your team is building and where I could contribute. Email me or send me a message on LinkedIn.": ["Suchst du Verstärkung für dein Team in Deutschland oder hast du Fragen zu einem meiner Projekte? Erzähl mir, woran ihr arbeitet und wie ich euch unterstützen könnte. Schreib mir per E-Mail oder auf LinkedIn.", "Almanya’da ekibine yeni birini mi arıyorsun? Üzerinde çalıştığınız projeyi ve nasıl katkı sağlayabileceğimi konuşalım. Projelerimle ilgili soruların için de bana e-posta veya LinkedIn üzerinden ulaşabilirsin."], "I studied computer engineering in Türkiye and worked on mobile apps and .NET applications in Istanbul. Back then, I used SQL to connect applications to their data. Today, I also use it to explore what that data can tell us.": ["Ich habe in der Türkei Computer Engineering studiert und in Istanbul an mobilen Apps und .NET-Anwendungen gearbeitet. Damals nutzte ich SQL, um Anwendungen mit Datenbanken zu verbinden. Heute untersuche ich damit auch, was die Daten über einen Prozess verraten.", "Türkiye’de bilgisayar mühendisliği okudum. İstanbul’da mobil uygulamalar ve .NET projeleri üzerinde çalıştım. O dönemde SQL’i uygulamaları veri tabanlarına bağlamak için kullanıyordum. Bugün aynı araçla verilerin bize neler anlatabileceğini de araştırıyorum."], "In my MSc in Data Analytics at Berlin School of Business and Innovation, I work with Python to clean datasets, visualize patterns and test predictive models.": ["Im Masterstudium Data Analytics an der Berlin School of Business and Innovation bereinige ich mit Python Datensätze, visualisiere Muster und teste Vorhersagemodelle.", "Berlin School of Business and Innovation’da veri analitiği yüksek lisansı yapıyorum. Python ile verileri temizliyor, örüntüleri görselleştiriyor ve tahmin modellerini test ediyorum."], "06　/　CONTACT": ["06 / KONTAKT", "06 / İLETİŞİM"], "01　/　ABOUT ME": ["01 / ÜBER MICH", "01 / HAKKIMDA"], "03　/　PORTFOLIO": ["03 / PORTFOLIO", "03 / PORTFOLYO"], "02 / TOOLKIT": ["02 / WERKZEUGE", "02 / ARAÇLAR"], "Technical Skills": ["Technische Kenntnisse", "Teknik Beceriler"], "Regression · Classification · KNN": ["Regression · Klassifikation · KNN", "Regresyon · Sınıflandırma · KNN"], "Data Analytics": ["Datenanalyse", "Veri Analitiği"], "Databases": ["Datenbanken", "Veri Tabanları"], "Machine Learning Basics": ["Grundlagen des maschinellen Lernens", "Makine Öğrenmesi Temelleri"], "Software Development": ["Softwareentwicklung", "Yazılım Geliştirme"], "Web Development": ["Webentwicklung", "Web Geliştirme"], "Tools": ["Werkzeuge", "Araçlar"], "04 / BACKGROUND": ["04 / WERDEGANG", "04 / GEÇMİŞİM"], "Experience & Education": ["Berufserfahrung und Studium", "Deneyim ve Eğitim"], "05 / LEARNING": ["05 / LERNEN", "05 / ÖĞRENME"], "Currently Exploring": ["Meine aktuellen Schwerpunkte", "Şu Sıralar Neler Öğreniyorum"], "Data Visualization": ["Datenvisualisierung", "Veri Görselleştirme"], "I try different ways to show the same dataset and compare which charts make trends easiest to spot.": ["Ich stelle denselben Datensatz auf verschiedene Arten dar und vergleiche, in welchen Diagrammen Trends am besten erkennbar sind.", "Aynı veri setini farklı grafiklerle gösterip eğilimlerin en kolay hangisinde fark edildiğini inceliyorum."], "Model Evaluation": ["Modellbewertung", "Model Değerlendirme"], "I compare how decision trees and KNN classify examples they haven’t seen during training.": ["Ich vergleiche, wie Entscheidungsbäume und KNN Beispiele einordnen, die sie aus dem Training noch nicht kennen.", "Karar ağaçları ve KNN’in eğitim sırasında görmedikleri örnekleri nasıl sınıflandırdığını karşılaştırıyorum."], "German in Berlin": ["Deutsch in Berlin", "Berlin’de Almanca"], "I’m building on my A2 German by practicing everyday conversations and learning vocabulary for work.": ["Mit Deutsch auf A2-Niveau übe ich Alltagsgespräche und erweitere meinen Wortschatz für den Beruf.", "A2 seviyesindeki Almancamı geliştirmek için günlük konuşma pratiği yapıyor ve iş hayatında kullanabileceğim kelimeler öğreniyorum."], "Languages": ["Sprachen", "Diller"], "Turkish · Native": ["Türkisch · Muttersprache", "Türkçe · Ana dil"], "English · B2": ["Englisch · B2", "İngilizce · B2"], "German · A2": ["Deutsch · A2", "Almanca · A2"], "Working Student, Store Operations · EDEKA": ["Werkstudent im Markt · EDEKA", "Mağaza Operasyonları (Werkstudent) · EDEKA"], "At EDEKA in Berlin, I monitor stock levels, replenish shelves and help the store manager coordinate daily operations.": ["Bei EDEKA in Berlin kontrolliere ich die Warenbestände, fülle Regale auf und unterstütze die Marktleitung bei der Koordination des Tagesgeschäfts.", "Berlin’deki EDEKA mağazasında stok seviyelerini kontrol ediyor, raflardaki eksik ürünleri tamamlıyor ve günlük mağaza operasyonlarının koordinasyonunda mağaza müdürüne destek oluyorum."]};
+
+// PROJELER — Yeni bir proje için aşağıdaki örneği kopyalayıp listenin başına ekle.
+
+/*
+
+{
+
+  title: {en:"Project name", de:"Projektname", tr:"Proje adı"},
+
+  tech: "Python / SQL",
+
+  description: {en:"Description", de:"Beschreibung", tr:"Açıklama"},
+
+  github: "",
+
+  demo: ""
+
+},
+
+*/
+
+const projects = [
+
+{
+
+  "title": {
+
+    "en": "Talk To Me",
+
+    "de": "Talk To Me",
+
+    "tr": "Talk To Me"
+
+  },
+
+  "tech": {
+
+    "en": "FLUTTER　/　FIREBASE",
+
+    "de": "FLUTTER　/　FIREBASE",
+
+    "tr": "FLUTTER　/　FIREBASE"
+
+  },
+
+  "description": {
+
+    "en": "For my graduation project, I built a language exchange app where learners can text, call or practice face to face over video.",
+
+    "de": "Für meine Abschlussarbeit habe ich eine App entwickelt, mit der Lernende per Chat, Sprach- oder Videoanruf Fremdsprachen üben können.",
+
+    "tr": "Bitirme projemde, kullanıcıların mesajlaşarak, sesli veya görüntülü görüşerek yabancı dil pratiği yapabildiği bir uygulama geliştirdim."
+
+  },
+
+  "art": "0",
+
+  "github": "",
+
+  "demo": ""
+
+},
+
+{
+
+  "title": {
+
+    "en": "Marmara Çit",
+
+    "de": "Marmara Çit",
+
+    "tr": "Marmara Çit"
+
+  },
+
+  "tech": {
+
+    "en": "WEB DEVELOPMENT",
+
+    "de": "WEBENTWICKLUNG",
+
+    "tr": "WEB GELİŞTİRME"
+
+  },
+
+  "description": {
+
+    "en": "A responsive website for a fencing company. Visitors can browse past installations, compare services and find the business on a map.",
+
+    "de": "Eine mobilfreundliche Website für einen Zaunbauer. Besucher können sich bisherige Arbeiten ansehen, Leistungen vergleichen und den Standort auf der Karte finden.",
+
+    "tr": "Marmara Çit için mobil uyumlu bir site hazırladım. Ziyaretçiler tamamlanan işleri inceleyebilir, hizmetleri karşılaştırabilir ve firmanın konumunu haritada görebilir."
+
+  },
+
+  "art": "1",
+
+  "github": "",
+
+  "demo": ""
+
+},
+
+{
+
+  "title": {
+
+    "en": "Parking Automation",
+
+    "de": "Parkplatzverwaltung",
+
+    "tr": "Otopark Otomasyonu"
+
+  },
+
+  "tech": {
+
+    "en": "C#　/　DESKTOP",
+
+    "de": "C# / DESKTOP",
+
+    "tr": "C# / MASAÜSTÜ"
+
+  },
+
+  "description": {
+
+    "en": "A parking management application I built in C# for my visual programming course at Karabük University.",
+
+    "de": "Eine Anwendung zur Parkplatzverwaltung, die ich im Kurs für visuelle Programmierung an der Universität Karabük mit C# entwickelt habe.",
+
+    "tr": "Karabük Üniversitesinde görsel programlama dersi için C# ile geliştirdiğim bir otopark yönetim uygulaması."
+
+  },
+
+  "art": "2",
+
+  "github": "",
+
+  "demo": ""
+
+},
+
+];
+
+const artwork=[...document.querySelectorAll('.grid template')];
+
+function renderProjects(lang){
+
+ const grid=document.querySelector('.grid');
+
+ grid.replaceChildren();
+
+ for(const item of projects){
+
+  const card=document.createElement('article');
+
+  function add(tag,value){
+
+   const el=document.createElement(tag);
+
+   el.textContent=typeof value==='string'?value:value[lang]||value.en;
+
+   card.append(el);return el
+
+  }
+
+  if(artwork[item.art])card.append(artwork[item.art].content.cloneNode(true));
+
+  else add('div','</>').className='cover';
+
+  add('small',item.tech);add('h3',item.title);add('p',item.description);
+
+  const links=add('div','');links.className='projectLinks';
+
+  for(const [name,url] of [['GitHub',item.github],['Demo',item.demo]]){
+
+   if(!/^https?:[/][/]/i.test(url))continue;
+
+   const a=document.createElement('a');a.href=url;a.textContent=name+' ↗';links.append(a)
+
+  }
+
+  grid.append(card)
+
+ }
+
+}
+
+const picker=document.querySelector('#lang'),nodes=[];
+
+const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+
+while(walk.nextNode()){
+
+ const n=walk.currentNode,k=n.data.trim();
+
+ if(Object.hasOwn(translations,k))nodes.push([n,n.data,k])
+
+}
+
+function localize(){
+
+ const lang=picker.value,i=['en','de','tr'].indexOf(lang);
+
+ root.lang=lang;renderProjects(lang);
+
+ for(const [n,source,key] of nodes)n.data=i?source.replace(key,translations[key][i-1]):source;
+
+ document.querySelectorAll('#bars text').forEach((el,j)=>el.textContent=['Mon Tue Wed Thu Fri Sat Sun','Mo Di Mi Do Fr Sa So','Pzt Sal Çar Per Cum Cmt Paz'][i].split(' ')[j]);
+
+ picker.setAttribute('aria-label',['Language','Sprache','Dil'][i]);
+
+ document.title='Batın Berkin Topaloğlu • '+(i===2?'Portfolyo':'Portfolio');
+
+ figure.querySelector('svg').setAttribute('aria-label',['Python groups events by day and plots a weekly chart','Python gruppiert Ereignisse nach Tag und erstellt ein Wochendiagramm','Python, etkinlikleri güne göre gruplandırıp haftalık grafik oluşturuyor'][i]);
+
+ themeLabel();update()
+
+}
+
+picker.onchange=localize;picker.value='en';localize()
+
+</script></html>
+
+
+
